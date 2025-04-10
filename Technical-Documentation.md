@@ -80,10 +80,11 @@ theoretical_value = pv_payoff * contract_size  # For linear options
 
 ### WebSocket Channels
 - Primary: `ticker.{instrument_name}.100ms`
-- Format: BBO (Best Bid/Offer) snapshots
+- Format: Full ticker snapshots
 - Data includes:
   - `best_ask_price`/`best_bid_price`
   - `best_ask_amount`/`best_bid_amount` (in underlying units)
+  - `greeks`, `index_price`, `mark_iv`, `timestamps` 
 
 ### Contract Multipliers
 Important multipliers for USDC-settled options:
@@ -103,8 +104,7 @@ Important multipliers for USDC-settled options:
 ### Optimization Points
 1. Efficient strike pair generation
 2. Smart filtering of invalid combinations
-3. Parallel scanning across coins
-4. Cache management for market data
+3. Cache management for market data
 
 ## Error Handling
 

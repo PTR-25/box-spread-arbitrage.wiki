@@ -15,7 +15,7 @@ Welcome to the Box Spread Arbitrage Scanner documentation!
    - Fee Structure
    - Performance Considerations
 
-3. [API Reference](API-Reference)
+3. [Code Reference](Code-Reference)
    - WebSocket Client
    - Scanner Service
    - Models
